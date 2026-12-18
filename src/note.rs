@@ -103,7 +103,7 @@ fn spawn_note(
         let click_time = obj.start_time;
         let spawn_time = click_time.as_seconds() - (((SPAWN_POSITION-50.-TARGET_POSITION)/NOTE_SPEED) as f64);
         //info!("SPAWN clicktime:{},spawntime:{},sec_last:{},secs:{}", click_time.as_seconds(), spawn_time, secs_last, secs);
-        if secs_last < spawn_time && spawn_time < secs {
+        if secs_last < spawn_time && spawn_time <= secs {
             // TODO:处理滑条长按类型
             // Notice: The slider's length can be used to determine the time it takes to complete the slider. length / (SliderMultiplier*100)*beatLength tells how many milliseconds it takes to complete one slide of the slider (assuming beatLength has been adjusted for inherited timing points).
             // TODO: 处理连打
