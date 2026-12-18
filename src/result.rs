@@ -193,13 +193,13 @@ fn setup_result_ui(
                 });
                 let rank = if score.hp <= 0. {
                     "F"
-                } else if score.acc > 95. {
+                } else if score.acc > 0.95 {
                     "S"
-                } else if score.acc > 90. {
+                } else if score.acc > 0.9 {
                     "A"
-                } else if score.acc > 80. {
+                } else if score.acc > 0.8 {
                     "B"
-                } else if score.acc > 70. {
+                } else if score.acc > 0.7 {
                     "C"
                 } else {
                     "D"

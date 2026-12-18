@@ -30,7 +30,7 @@ impl ScoreResource {
         //       (perfect * 300) + (good * 100) + (bad * 50)
         // acc = --------------------------------------------
         //           (perfect + good + bad + miss) * 300
-        self.acc = (self.perfect * 300 + self.good * 100 + self.bad * 50) as f32 / ((self.perfect + self.good + self.good + self.miss) as f32 * 300.);
+        self.acc = (self.perfect * 300 + self.good * 100 + self.bad * 50) as f32 / ((self.perfect + self.good + self.bad + self.miss) as f32 * 300.);
     }
     fn add_combo(&mut self) {
         self.combo += 1;
