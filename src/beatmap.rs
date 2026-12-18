@@ -137,7 +137,7 @@ fn setup(
                         title = &beatmap.beatmaps[0].title;
                     }
                     let mut author = &beatmap.beatmaps[0].artist_unicode;
-                    if title.is_empty() {
+                    if artist.is_empty() {
                         author = &beatmap.beatmaps[0].artist;
                     }
                     parent.spawn_bundle(NodeBundle {
